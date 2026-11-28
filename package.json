@@ -1,6 +1,6 @@
 {
   "name": "dsh-voice-tts",
-  "version": "0.1.9",
+  "version": "0.7.2",
   "description": "给 DSH 装一张嘴：把助手回复念出来。浏览器 Web Speech 优先、Windows SAPI 兜底，带消息栏喇叭按钮、选字阅读与设置页。",
   "keywords": [
     "dsh",
